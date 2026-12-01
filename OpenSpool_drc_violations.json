@@ -1,18 +1,19 @@
 {
   "board": "/home/ralul/Dev/OpenSpool/OpenSpool.kicad_pcb",
-  "timestamp": "2026-11-30T23:11:58",
-  "total_violations": 2,
+  "timestamp": "2026-12-01T20:49:18",
+  "total_violations": 3,
   "violation_counts": {
     "lib_footprint_issues": 1,
+    "track_dangling": 1,
     "unconnected_items": 1
   },
   "severity_counts": {
     "error": 1,
-    "warning": 1,
+    "warning": 2,
     "info": 0
   },
   "category_counts": {
-    "violations": 1,
+    "violations": 2,
     "unconnected_items": 1
   },
   "violations": [
@@ -38,6 +39,27 @@
       ]
     },
     {
+      "type": "track_dangling",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Track has unconnected end",
+      "location": {
+        "x": 42.0,
+        "y": 75.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Track [Net-(PS1-+VIN_(VCC))] on F.Cu, length 0.0177 mm",
+          "uuid": "839a0505-f739-46a0-ba2d-7fdf356c6033",
+          "pos": {
+            "x": 42.0,
+            "y": 75.0
+          }
+        }
+      ]
+    },
+    {
       "type": "unconnected_items",
       "severity": "error",
       "category": "unconnected_items",
@@ -58,7 +80,7 @@
         },
         {
           "description": "Zone [GND] on F.Cu and B.Cu, priority 0",
-          "uuid": "eced4e93-7ced-4558-8711-60dc028cd0db",
+          "uuid": "e5fe8c29-ecae-4a55-a405-0f7260f6d09f",
           "pos": {
             "x": 29.5,
             "y": 19.5
