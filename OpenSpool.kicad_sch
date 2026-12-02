@@ -773,6 +773,334 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BAT54LT1G:BAT54LT1G"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -5.08 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "BAT54LT1G"
+				(at -5.08 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "BAT54LT1G:SOT95P240X111-3N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/BAT54LT1G_ON_Semiconductor.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Diode Schottky 30 V 200mA (DC) Surface Mount SOT-23-3 (TO-236)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BAT54LT1G_ON_Semiconductor.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "ON Semiconductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.11mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "BAT54LT1G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "18"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/BAT54LT1G/Onsemi/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "IPC-7351B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "UNIT" "mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "BAT54LT1G_0_0"
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 3.81) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.81) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CRA2512-FZ-R050ELF:CRA2512-FZ-R050ELF"
 			(pin_names
 				(offset 1.016)
@@ -1857,188 +2185,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Diode:BAT54W"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BAT54W"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky barrier diode, SOT-323"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "schottky diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?323*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BAT54W_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BAT54W_1_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 0 90)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5667,28 +5813,16 @@
 		)
 	)
 	(junction
-		(at 92.71 52.07)
+		(at 81.28 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "01f10dc6-8e62-4121-94cd-72cf1d526de8")
-	)
-	(junction
-		(at 190.5 207.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "152e74c4-2ecd-4d78-b114-ebf1521d4727")
+		(uuid "085c3ef9-bffa-4243-9f07-7ae36e7dffbd")
 	)
 	(junction
 		(at 160.02 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1935adf5-4f88-4419-9f02-394b0c066217")
-	)
-	(junction
-		(at 100.33 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1d76f8be-274b-4491-b74b-1be0876dc1fb")
 	)
 	(junction
 		(at 260.35 96.52)
@@ -5713,12 +5847,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42e61542-7ae8-4925-9040-746304250228")
-	)
-	(junction
-		(at 81.28 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c286e66-39c2-44ef-832f-c0e325fefdef")
 	)
 	(junction
 		(at 127 52.07)
@@ -5763,12 +5891,6 @@
 		(uuid "9230220a-f601-4bdb-8ddc-cd56a0e57a3b")
 	)
 	(junction
-		(at 182.88 207.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99e6d401-e7ae-4d22-81ae-42a0dc5b6cff")
-	)
-	(junction
 		(at 250.19 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5785,12 +5907,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b95585c6-1810-4cc4-885d-af062d234d24")
-	)
-	(junction
-		(at 55.88 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd1d4d5e-a66a-4690-bf43-06de3405603f")
 	)
 	(junction
 		(at 143.51 198.12)
@@ -5811,10 +5927,22 @@
 		(uuid "d7fd177d-223b-4321-8fc1-a3a1c6712a84")
 	)
 	(junction
+		(at 81.28 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d969c56e-7ab4-48a8-87d5-4e50cf44506e")
+	)
+	(junction
 		(at 154.94 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de4b0019-1711-417b-8c4d-6de9f0d52781")
+	)
+	(junction
+		(at 198.12 207.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e318a7a9-5d4b-4ecd-9cf4-998d330318e2")
 	)
 	(junction
 		(at 60.96 198.12)
@@ -5835,10 +5963,22 @@
 		(uuid "eb798dd2-7ada-4553-b920-27c361d6f8fc")
 	)
 	(junction
+		(at 182.88 207.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edbe1492-0188-4f99-b479-c63daa05b45c")
+	)
+	(junction
 		(at 173.99 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f5fcb04f-d75b-4ed2-b648-caa23734f14a")
+	)
+	(junction
+		(at 81.28 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fafde715-529c-442c-9994-b92cd9aa4249")
 	)
 	(junction
 		(at 250.19 193.04)
@@ -5875,16 +6015,6 @@
 			(type default)
 		)
 		(uuid "05a7cbe3-1fa6-49d2-b32b-d66c7bdebb6e")
-	)
-	(wire
-		(pts
-			(xy 182.88 193.04) (xy 222.25 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06edc522-a615-460c-8b0e-44d62f62ae9c")
 	)
 	(wire
 		(pts
@@ -5968,6 +6098,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 52.07) (xy 185.42 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1303f107-1eea-44e3-b2ed-efc8bd29aede")
+	)
+	(wire
+		(pts
 			(xy 186.69 154.94) (xy 186.69 151.13)
 		)
 		(stroke
@@ -5975,6 +6115,16 @@
 			(type default)
 		)
 		(uuid "13217cf1-fec9-408b-9089-acbbc2963df0")
+	)
+	(wire
+		(pts
+			(xy 182.88 207.01) (xy 182.88 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "135b6dd7-02c2-4096-827c-cf93964ff1b3")
 	)
 	(wire
 		(pts
@@ -6108,7 +6258,17 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 64.008) (xy 100.33 63.5)
+			(xy 76.2 71.12) (xy 81.28 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fa25f6b-d207-4d9f-ad32-5a207330e58f")
+	)
+	(wire
+		(pts
+			(xy 68.072 55.88) (xy 64.516 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6168,23 +6328,13 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 201.93) (xy 190.5 207.01)
+			(xy 198.12 201.93) (xy 198.12 207.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3888f6d1-3f94-4dcf-b800-0c220ab47b48")
-	)
-	(wire
-		(pts
-			(xy 190.5 219.71) (xy 190.5 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3de0b8fc-796d-498c-8066-3bc55ac17de2")
 	)
 	(wire
 		(pts
@@ -6195,6 +6345,16 @@
 			(type default)
 		)
 		(uuid "3e5e42fc-72a0-4b1a-b65d-52d541a8168c")
+	)
+	(wire
+		(pts
+			(xy 198.12 207.01) (xy 212.09 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "417f1744-dc77-49d3-bf7c-bbe9481fa9f3")
 	)
 	(wire
 		(pts
@@ -6238,16 +6398,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 207.01) (xy 182.88 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "490e60a0-a0d8-463b-a958-6a6aedfd4f59")
-	)
-	(wire
-		(pts
 			(xy 182.88 193.04) (xy 182.88 201.93)
 		)
 		(stroke
@@ -6255,6 +6405,16 @@
 			(type default)
 		)
 		(uuid "492c2e46-7876-4328-98bb-f4e93df70b65")
+	)
+	(wire
+		(pts
+			(xy 92.71 205.74) (xy 92.71 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a7d8d3f-e639-4789-bac3-84a03df5ca3a")
 	)
 	(wire
 		(pts
@@ -6278,13 +6438,13 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 207.01) (xy 212.09 207.01)
+			(xy 81.28 85.09) (xy 81.28 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4c4dd947-3de1-4637-bac1-fb1b01956c02")
+		(uuid "4dbd7206-f771-4c1b-8c4d-79e8d28a210f")
 	)
 	(wire
 		(pts
@@ -6318,6 +6478,26 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 49.53) (xy 81.28 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "526a0794-9291-4045-9635-9799edb5de75")
+	)
+	(wire
+		(pts
+			(xy 81.28 71.12) (xy 81.28 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "529c076f-9d36-49f9-9dce-5acc386480ce")
+	)
+	(wire
+		(pts
 			(xy 260.35 96.52) (xy 260.35 99.06)
 		)
 		(stroke
@@ -6348,7 +6528,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 68.58) (xy 60.96 74.93)
+			(xy 86.36 109.22) (xy 86.36 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6378,26 +6558,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 52.07) (xy 92.71 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65da0c8f-90a9-488f-9480-5786d3096a13")
-	)
-	(wire
-		(pts
-			(xy 100.33 52.07) (xy 100.33 52.832)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67785318-0d9e-4718-921f-5bd07c583e4d")
-	)
-	(wire
-		(pts
 			(xy 353.06 154.94) (xy 186.69 154.94)
 		)
 		(stroke
@@ -6405,16 +6565,6 @@
 			(type default)
 		)
 		(uuid "6a99dc55-e0ad-43b4-9806-1cb98f4b6509")
-	)
-	(wire
-		(pts
-			(xy 81.28 52.07) (xy 81.28 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b38af46-2c4a-4435-9196-b408b2e666ab")
 	)
 	(wire
 		(pts
@@ -6468,7 +6618,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 52.07) (xy 55.88 74.93)
+			(xy 81.28 52.07) (xy 81.28 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6498,7 +6648,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 62.23) (xy 58.42 74.93)
+			(xy 83.82 102.87) (xy 83.82 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6568,7 +6718,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 193.04) (xy 182.88 193.04)
+			(xy 171.45 193.04) (xy 222.25 193.04)
 		)
 		(stroke
 			(width 0)
@@ -6605,16 +6755,6 @@
 			(type default)
 		)
 		(uuid "931c7078-a22b-4de6-b586-675f3f9d6cf4")
-	)
-	(wire
-		(pts
-			(xy 182.88 207.01) (xy 182.88 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "945e8cbd-0d2c-4458-8fd1-630b2bd76ab8")
 	)
 	(wire
 		(pts
@@ -6658,6 +6798,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 55.88) (xy 81.28 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ee6f7fa-6c0a-4c56-99de-90a4049b2c03")
+	)
+	(wire
+		(pts
 			(xy 195.58 59.69) (xy 195.58 67.31)
 		)
 		(stroke
@@ -6675,16 +6825,6 @@
 			(type default)
 		)
 		(uuid "a664a95d-405a-4dfb-8e41-381510d423fd")
-	)
-	(wire
-		(pts
-			(xy 127 52.07) (xy 165.1 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6651ddf-aa7d-4fbf-b1cb-215fb7f1ad74")
 	)
 	(wire
 		(pts
@@ -6728,17 +6868,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 52.07) (xy 185.42 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1e7612b-8a38-4625-864e-ccc1a17494e1")
-	)
-	(wire
-		(pts
-			(xy 182.88 207.01) (xy 190.5 207.01)
+			(xy 171.45 207.01) (xy 182.88 207.01)
 		)
 		(stroke
 			(width 0)
@@ -6815,16 +6945,6 @@
 			(type default)
 		)
 		(uuid "c00d3793-f2f6-4a43-a2a5-6bf334b6bd2b")
-	)
-	(wire
-		(pts
-			(xy 71.12 52.07) (xy 81.28 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c326d736-7c72-486f-8d6e-dfd614cf1ec3")
 	)
 	(wire
 		(pts
@@ -7008,13 +7128,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 52.07) (xy 100.33 52.07)
+			(xy 198.12 220.98) (xy 198.12 224.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e77e2a3c-a01e-4ebb-87b1-00226ad52702")
+		(uuid "e79690c7-2c03-4fe0-9376-7110468112f4")
 	)
 	(wire
 		(pts
@@ -7038,7 +7158,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 60.96) (xy 81.28 63.5)
+			(xy 68.58 71.12) (xy 64.77 71.12)
 		)
 		(stroke
 			(width 0)
@@ -7098,23 +7218,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 52.07) (xy 92.71 208.28)
+			(xy 182.88 207.01) (xy 198.12 207.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f44e6e0d-61d2-4d85-9252-4d19051d2f5c")
-	)
-	(wire
-		(pts
-			(xy 55.88 52.07) (xy 63.5 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f57019dc-69c1-40f6-a758-e1626fef20aa")
+		(uuid "f4beed5f-384f-497f-a9a1-e0687d467ac0")
 	)
 	(wire
 		(pts
@@ -7128,6 +7238,16 @@
 	)
 	(wire
 		(pts
+			(xy 79.248 55.88) (xy 81.28 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f90a96f0-f8b1-4f15-af04-bb71a6930141")
+	)
+	(wire
+		(pts
 			(xy 292.1 134.62) (xy 294.64 134.62)
 		)
 		(stroke
@@ -7138,7 +7258,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 52.07) (xy 127 52.07)
+			(xy 81.28 52.07) (xy 109.22 52.07)
 		)
 		(stroke
 			(width 0)
@@ -7312,6 +7432,150 @@
 		)
 	)
 	(symbol
+		(lib_id "GRM31CR71E106MA12K:GRM31CR71E106MA12K")
+		(at 171.45 215.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ede426d-ed91-435e-a535-30aab527ec60")
+		(property "Reference" "C5"
+			(at 171.45 207.518 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GRM31CR71E106MA12K"
+			(at 171.45 210.058 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GRM31CR71E106MA12K:CAPC3216X180N"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM31CR71E106MA12K_Murata.pdf"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "SMD capacitor X7R(EIA) with capacitance 10uF Tol.20%. Rated voltage 25Vdc 125C"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM31CR71E106MA12K_Murata.pdf"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "GRM31CR71E106MA12K"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "1206 Murata"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM31CR71E106MA12K/Murata/view-part/"
+			(at 171.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "accbb3bb-f33c-434d-a1e9-6c1f7925abf4")
+		)
+		(pin "1"
+			(uuid "125c1ce4-0e92-43c7-adc7-611bad278b3a")
+		)
+		(instances
+			(project "OpenSpool"
+				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 163.83 228.6 0)
 		(unit 1)
@@ -7390,7 +7654,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 63.5 0)
+		(at 64.516 55.88 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7400,7 +7664,7 @@
 		(dnp no)
 		(uuid "106511a6-40e0-47a8-8ca6-2bf5d2c6ec2b")
 		(property "Reference" "#PWR011"
-			(at 100.33 69.85 0)
+			(at 58.166 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7411,7 +7675,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 68.58 0)
+			(at 59.436 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7421,7 +7685,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 63.5 0)
+			(at 64.516 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7432,7 +7696,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 63.5 0)
+			(at 64.516 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7443,7 +7707,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 63.5 0)
+			(at 64.516 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7467,7 +7731,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 55.88 52.07 0)
+		(at 81.28 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7478,7 +7742,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a3407f1-e7e8-4995-a56b-21896aa17fa1")
 		(property "Reference" "#PWR02"
-			(at 55.88 55.88 0)
+			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7489,7 +7753,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 55.88 46.99 0)
+			(at 81.28 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7499,7 +7763,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 52.07 0)
+			(at 81.28 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7510,7 +7774,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 52.07 0)
+			(at 81.28 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7521,7 +7785,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 55.88 52.07 0)
+			(at 81.28 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8295,7 +8559,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 58.42 62.23 180)
+		(at 83.82 102.87 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8306,7 +8570,7 @@
 		(fields_autoplaced yes)
 		(uuid "2d5393dd-d1be-40be-8ed9-c80e79dfd78b")
 		(property "Reference" "#PWR09"
-			(at 58.42 55.88 0)
+			(at 83.82 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8317,7 +8581,7 @@
 			)
 		)
 		(property "Value" "Earth"
-			(at 58.42 57.15 0)
+			(at 83.82 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8327,7 +8591,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 62.23 0)
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8338,7 +8602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 62.23 0)
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8349,7 +8613,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 58.42 62.23 0)
+			(at 83.82 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8707,7 +8971,7 @@
 	)
 	(symbol
 		(lib_id "EEUFC1V101:EEUFC1V101")
-		(at 81.28 55.88 270)
+		(at 73.66 71.12 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8718,29 +8982,27 @@
 		(fields_autoplaced yes)
 		(uuid "3b0a6484-6956-4c5a-922d-938b1726e773")
 		(property "Reference" "C1"
-			(at 85.09 55.3065 90)
+			(at 72.9634 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "EEUFC1V101"
-			(at 85.09 57.8465 90)
+			(at 72.9634 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "EEUFC1V101:CAPPRD350W60D800H1150"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8752,7 +9014,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/EEU-FC1V101_Panasonic_Electronic.pdf"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8764,7 +9026,7 @@
 			)
 		)
 		(property "Description" "Capacitor,Alum Electrolytic,Cap 100 uF,Tol 20%,Vol-Rtg 35 VDC,Radial,8x11.5,Bulk | Panasonic Electronic Components EEU-FC1V101"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8776,7 +9038,7 @@
 			)
 		)
 		(property "A_max" "11.5"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8788,7 +9050,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/EEU-FC1V101_Panasonic_Electronic.pdf"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8800,7 +9062,7 @@
 			)
 		)
 		(property "D_nom" "8"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8812,7 +9074,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Panasonic Electronic"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8824,7 +9086,7 @@
 			)
 		)
 		(property "MPN" "EEU-FC1V101"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8836,7 +9098,7 @@
 			)
 		)
 		(property "PARTREV" "20-DEC-19"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8848,7 +9110,7 @@
 			)
 		)
 		(property "Package" "RADIAL-2 Panasonic"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8860,7 +9122,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/EEU-FC1V101/Panasonic/view-part/"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8872,7 +9134,7 @@
 			)
 		)
 		(property "b_max" "0.65"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8884,7 +9146,7 @@
 			)
 		)
 		(property "b_nom" "0.6"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8896,7 +9158,7 @@
 			)
 		)
 		(property "e_nom" "3.5"
-			(at 81.28 55.88 0)
+			(at 73.66 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9256,7 +9518,7 @@
 	)
 	(symbol
 		(lib_id "1881561:1881561")
-		(at 58.42 85.09 270)
+		(at 83.82 125.73 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9267,7 +9529,7 @@
 		(fields_autoplaced yes)
 		(uuid "5daa98e1-d730-4d0b-bc82-4876d0785459")
 		(property "Reference" "J1"
-			(at 64.77 83.8199 90)
+			(at 90.17 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9278,7 +9540,7 @@
 			)
 		)
 		(property "Value" "1881561"
-			(at 64.77 86.3599 90)
+			(at 90.17 126.9999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9289,7 +9551,7 @@
 			)
 		)
 		(property "Footprint" "1881561:PHOENIX_1881561"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9301,7 +9563,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/1881561_Phoenix_Contact.pdf"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9313,7 +9575,7 @@
 			)
 		)
 		(property "Description" "Pluggable Header 2.5mm 20AWG 160V 4A 3 Position MICRO-COMBICON MCV Series | Phoenix Contact 1881561"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9325,7 +9587,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/1881561_Phoenix_Contact.pdf"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9337,7 +9599,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Phoenix Contact"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9349,7 +9611,7 @@
 			)
 		)
 		(property "MPN" "1881561"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9361,7 +9623,7 @@
 			)
 		)
 		(property "PARTREV" "19.03.2015"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9373,7 +9635,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/1881561/Phoenix+Contact/view-part/"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9385,7 +9647,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 58.42 85.09 0)
+			(at 83.82 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9621,7 +9883,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 190.5 228.6 0)
+		(at 198.12 224.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9631,7 +9893,7 @@
 		(dnp no)
 		(uuid "5f641acf-2d7b-4eb8-9e12-298133633298")
 		(property "Reference" "#PWR027"
-			(at 190.5 234.95 0)
+			(at 198.12 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9642,7 +9904,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 233.68 0)
+			(at 198.12 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9652,7 +9914,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 228.6 0)
+			(at 198.12 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +9925,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 228.6 0)
+			(at 198.12 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9674,7 +9936,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 228.6 0)
+			(at 198.12 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9776,7 +10038,7 @@
 	)
 	(symbol
 		(lib_id "MBR1060:MBR1060")
-		(at 170.18 52.07 0)
+		(at 114.3 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9786,7 +10048,7 @@
 		(dnp no)
 		(uuid "6bd986c9-812c-479b-b17c-2acd1bff0aa1")
 		(property "Reference" "D2"
-			(at 170.18 45.72 0)
+			(at 114.3 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9796,7 +10058,7 @@
 			)
 		)
 		(property "Value" "MBR1060"
-			(at 170.18 48.26 0)
+			(at 114.3 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9806,7 +10068,7 @@
 			)
 		)
 		(property "Footprint" "MBR1060:TO508P1050X476X2020-2"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9818,7 +10080,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MBR1060_Taiwan_Semiconductor.pdf"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9830,7 +10092,7 @@
 			)
 		)
 		(property "Description" "10A, 60V, Automotive Planar Schottky"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9842,7 +10104,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MBR1060_Taiwan_Semiconductor.pdf"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9854,7 +10116,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Taiwan Semiconductor"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9866,7 +10128,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "20.20mm"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9878,7 +10140,7 @@
 			)
 		)
 		(property "MPN" "MBR1060"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9890,7 +10152,7 @@
 			)
 		)
 		(property "PARTREV" "G2103"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9902,7 +10164,7 @@
 			)
 		)
 		(property "Package" "TO-220AC Taiwan Semiconductor"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9914,7 +10176,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/MBR1060/taiwan/view-part/"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9926,7 +10188,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 170.18 52.07 0)
+			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10110,8 +10372,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 186.69 219.71 0)
+		(lib_id "BAT54LT1G:BAT54LT1G")
+		(at 190.5 218.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10120,9 +10382,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "85580a71-6bdf-47bc-9400-1634d89e5970")
-		(property "Reference" "D7"
-			(at 186.3725 213.36 0)
+		(uuid "85cfaa71-5246-4a64-b3a6-88b466ef5ad4")
+		(property "Reference" "D5"
+			(at 190.5 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10131,8 +10393,8 @@
 				)
 			)
 		)
-		(property "Value" "BAT54W"
-			(at 186.3725 215.9 0)
+		(property "Value" "BAT54LT1G"
+			(at 190.5 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10141,8 +10403,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 186.69 224.155 0)
+		(property "Footprint" "BAT54LT1G:SOT95P240X111-3N"
+			(at 190.5 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10150,10 +10412,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 186.69 219.71 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/BAT54LT1G_ON_Semiconductor.pdf"
+			(at 190.5 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10161,10 +10424,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 186.69 219.71 0)
+		(property "Description" "Diode Schottky 30 V 200mA (DC) Surface Mount SOT-23-3 (TO-236)"
+			(at 190.5 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10172,30 +10436,126 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(pin "2"
-			(uuid "21548846-e9d1-4f1d-a110-9cc4a7ac184f")
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BAT54LT1G_ON_Semiconductor.pdf"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "ON Semiconductor"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.11mm"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "BAT54LT1G"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "18"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/BAT54LT1G/Onsemi/view-part/"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC-7351B"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "UNIT" "mm"
+			(at 190.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
 		(pin "3"
-			(uuid "60d499d2-284f-40ec-bebd-fefe4f75ea2d")
+			(uuid "e843024e-c94c-45d3-a3dd-2e6c4c10e65d")
+		)
+		(pin "2"
+			(uuid "822cf333-1b46-466c-91e4-daa9ef6e34d7")
 		)
 		(pin "1"
-			(uuid "1cf19c62-f1a3-4654-aa5f-6b7809f2dbc3")
+			(uuid "dd77fdbc-0776-4708-994a-24b0c4f93adf")
 		)
 		(instances
 			(project "OpenSpool"
 				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
-					(reference "D7")
+					(reference "D5")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 60.96 68.58 0)
-		(mirror x)
+		(lib_id "power:+24V")
+		(at 92.71 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10203,9 +10563,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "90a7d5ec-7e14-4f87-9c07-b263bc1b2d9e")
-		(property "Reference" "#PWR010"
-			(at 60.96 62.23 0)
+		(fields_autoplaced yes)
+		(uuid "8cb28712-3e43-49b2-a8f2-ea5c666a646c")
+		(property "Reference" "#PWR031"
+			(at 92.71 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10215,8 +10576,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 60.96 63.5 0)
+		(property "Value" "+24V"
+			(at 92.71 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10226,7 +10587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 68.58 0)
+			(at 92.71 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10237,7 +10598,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 68.58 0)
+			(at 92.71 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 92.71 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09e7dd8c-a32e-4d91-b6a2-37bc51d545b0")
+		)
+		(instances
+			(project "OpenSpool"
+				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 109.22 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90a7d5ec-7e14-4f87-9c07-b263bc1b2d9e")
+		(property "Reference" "#PWR010"
+			(at 86.36 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10248,7 +10687,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 60.96 68.58 0)
+			(at 86.36 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10271,91 +10710,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:BAT54W")
-		(at 186.69 201.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9273199a-c9d9-4270-aa16-ea609f282129")
-		(property "Reference" "D6"
-			(at 186.3725 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAT54W"
-			(at 186.3725 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 186.69 206.375 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54W_SER.pdf"
-			(at 186.69 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky barrier diode, SOT-323"
-			(at 186.69 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "329fd9e2-7432-4cff-810f-9e31181a8f75")
-		)
-		(pin "3"
-			(uuid "decefc7a-ac4a-415e-b000-669b10b9eb59")
-		)
-		(pin "1"
-			(uuid "41696e33-d01a-4e45-98ef-3bd19dc80cac")
-		)
-		(instances
-			(project "OpenSpool"
-				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Fuse")
-		(at 67.31 52.07 270)
+		(at 81.28 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10366,27 +10722,29 @@
 		(fields_autoplaced yes)
 		(uuid "97227b46-c8bc-4e43-821a-18e3065f9212")
 		(property "Reference" "F1"
-			(at 67.31 45.72 90)
+			(at 83.82 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "4A slow-blow"
-			(at 67.31 48.26 90)
+			(at 83.82 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal"
-			(at 67.31 50.292 90)
+			(at 79.502 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10397,7 +10755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 52.07 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10408,7 +10766,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 67.31 52.07 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10419,7 +10777,7 @@
 			)
 		)
 		(property "MPN" "Littelfuse 0217004.HXP"
-			(at 67.31 52.07 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10748,87 +11106,6 @@
 			(project "OpenSpool"
 				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
 					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 154.94 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a8fd87cd-2623-4d78-9c58-c87113c04b56")
-		(property "Reference" "C9"
-			(at 157.734 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 157.734 108.204 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 154.94 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 154.94 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25d53844-9c12-474a-a4bf-e811d0068151")
-		)
-		(pin "2"
-			(uuid "c20a5919-42b8-426d-8f04-dfb2d3f55bfc")
-		)
-		(instances
-			(project "OpenSpool"
-				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
-					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11639,87 +11916,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 171.45 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d378cff8-0a86-4e55-a82b-d7fa87b482d5")
-		(property "Reference" "C5"
-			(at 172.085 219.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 172.085 214.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 172.415 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 171.45 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bbacf02f-fdfe-43da-aead-ee27d742ebc1")
-		)
-		(pin "2"
-			(uuid "35513d6e-aef2-4475-8a2f-67cc3ebe74e1")
-		)
-		(instances
-			(project "OpenSpool"
-				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "GRM21BR71H104KA01L:GRM21BR71H104KA01L")
 		(at 210.82 58.42 90)
 		(unit 1)
@@ -12018,6 +12214,150 @@
 		)
 	)
 	(symbol
+		(lib_id "GRM31CR71E106MA12K:GRM31CR71E106MA12K")
+		(at 154.94 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dba34561-7dfb-48fa-821a-317c9f757eaa")
+		(property "Reference" "C9"
+			(at 154.94 99.568 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GRM31CR71E106MA12K"
+			(at 154.94 102.108 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "GRM31CR71E106MA12K:CAPC3216X180N"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM31CR71E106MA12K_Murata.pdf"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "SMD capacitor X7R(EIA) with capacitance 10uF Tol.20%. Rated voltage 25Vdc 125C"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM31CR71E106MA12K_Murata.pdf"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "GRM31CR71E106MA12K"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "1206 Murata"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM31CR71E106MA12K/Murata/view-part/"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "e1cbaf97-6b8a-4123-a158-2ad5d6b204ba")
+		)
+		(pin "1"
+			(uuid "f121636e-82a6-410c-9fcb-99bd1a889ec7")
+		)
+		(instances
+			(project "OpenSpool"
+				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "CRA2512-FZ-R050ELF:CRA2512-FZ-R050ELF")
 		(at 127 80.01 270)
 		(unit 1)
@@ -12164,7 +12504,7 @@
 	)
 	(symbol
 		(lib_id "GRM21BR71H104KA01L:GRM21BR71H104KA01L")
-		(at 100.33 58.42 270)
+		(at 73.66 55.88 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12175,7 +12515,7 @@
 		(dnp no)
 		(uuid "dcf67732-92a4-43e8-a574-5e6c10daa25f")
 		(property "Reference" "C2"
-			(at 104.14 59.6902 90)
+			(at 62.738 49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12186,7 +12526,7 @@
 			)
 		)
 		(property "Value" "GRM21BR71H104KA01L"
-			(at 104.14 57.1502 90)
+			(at 52.578 51.308 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12197,7 +12537,7 @@
 			)
 		)
 		(property "Footprint" "GRM21BR71H104KA01L:CAPC2012X135"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12209,7 +12549,7 @@
 			)
 		)
 		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/GRM21BR71H104KA01L_Murata.pdf"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12221,7 +12561,7 @@
 			)
 		)
 		(property "Description" "SMD Capacitor X7R(EIA) with Capacitance: 0.10uF Tol. 10%. Rated Voltage: 50Vdc"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12233,7 +12573,7 @@
 			)
 		)
 		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/GRM21BR71H104KA01L_Murata.pdf"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12245,7 +12585,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Murata"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12257,7 +12597,7 @@
 			)
 		)
 		(property "MPN" "GRM21BR71H104KA01L"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12269,7 +12609,7 @@
 			)
 		)
 		(property "Package" "805-2 Murata"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12281,7 +12621,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/GRM21BR71H104KA01L/Murata/view-part/"
-			(at 100.33 58.42 0)
+			(at 73.66 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12309,7 +12649,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 63.5 0)
+		(at 64.77 71.12 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12319,7 +12659,7 @@
 		(dnp no)
 		(uuid "de21272b-5806-4eed-ad98-09e51f01b0b4")
 		(property "Reference" "#PWR012"
-			(at 81.28 69.85 0)
+			(at 58.42 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12330,7 +12670,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 68.58 0)
+			(at 59.69 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12340,7 +12680,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 63.5 0)
+			(at 64.77 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12351,7 +12691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 63.5 0)
+			(at 64.77 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12362,7 +12702,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 63.5 0)
+			(at 64.77 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12701,6 +13041,188 @@
 			(project "OpenSpool"
 				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BAT54LT1G:BAT54LT1G")
+		(at 190.5 199.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7f3b756-e6a8-4ec3-ac40-44e54a98763d")
+		(property "Reference" "D4"
+			(at 190.5 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT54LT1G"
+			(at 190.5 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BAT54LT1G:SOT95P240X111-3N"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/BAT54LT1G_ON_Semiconductor.pdf"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Diode Schottky 30 V 200mA (DC) Surface Mount SOT-23-3 (TO-236)"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BAT54LT1G_ON_Semiconductor.pdf"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "ON Semiconductor"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.11mm"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "BAT54LT1G"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "18"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/BAT54LT1G/Onsemi/view-part/"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC-7351B"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "UNIT" "mm"
+			(at 190.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "b1af088a-c4df-4dfb-a4d9-79dd00e470b3")
+		)
+		(pin "3"
+			(uuid "ca4e28c8-d186-4cec-a7e6-eab311d0c038")
+		)
+		(pin "2"
+			(uuid "79778cea-b59c-4f2d-8b1e-3081b9399aff")
+		)
+		(instances
+			(project "OpenSpool"
+				(path "/bf114c52-cae8-412c-bdc1-b8ca4aee22eb"
+					(reference "D4")
 					(unit 1)
 				)
 			)
